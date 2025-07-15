@@ -1,39 +1,41 @@
 # 个人博客
 
-#### 介绍
-{**以下是 Gitee 平台说明，您可以替换此简介**
-Gitee 是 OSCHINA 推出的基于 Git 的代码托管平台（同时支持 SVN）。专为开发者提供稳定、高效、安全的云端软件开发协作平台
-无论是个人、团队、或是企业，都能够用 Gitee 实现代码托管、项目管理、协作开发。企业项目请看 [https://gitee.com/enterprises](https://gitee.com/enterprises)}
+## 介绍
+这是一个个人博客项目，用于展示和分享个人的技术文章和生活随笔。项目结构清晰，易于扩展和维护，适合用于个人网站的搭建。
 
-#### 软件架构
-软件架构说明
+## 软件架构
+项目采用前后端分离的架构模式，前端使用现代的Web技术栈，后端使用稳定高效的服务器端技术。数据库选用高性能的关系型数据库，确保数据的安全和可靠。
 
+## 安装教程
+1. 克隆项目到本地：
+   ```bash
+   git clone https://gitee.com/kokomi123/blog.git
+   ```
+2. 进入项目目录并安装依赖：
+   ```bash
+   cd blog
+   npm install
+   ```
+3. 配置数据库连接信息。
+4. 启动项目：
+   ```bash
+   npm start
+   ```
 
-#### 安装教程
+## 使用说明
+- 访问博客首页，浏览最新文章。
+- 点击文章标题查看详细内容。
+- 注册并登录以发表评论和点赞。
+- 管理员可以发布新文章和管理用户评论。
 
-1.  xxxx
-2.  xxxx
-3.  xxxx
+## 参与贡献
+1. Fork 项目。
+2. 创建新分支。
+3. 提交代码更改。
+4. 发起 Pull Request。
 
-#### 使用说明
-
-1.  xxxx
-2.  xxxx
-3.  xxxx
-
-#### 参与贡献
-
-1.  Fork 本仓库
-2.  新建 Feat_xxx 分支
-3.  提交代码
-4.  新建 Pull Request
-
-
-#### 特技
-
-1.  使用 Readme\_XXX.md 来支持不同的语言，例如 Readme\_en.md, Readme\_zh.md
-2.  Gitee 官方博客 [blog.gitee.com](https://blog.gitee.com)
-3.  你可以 [https://gitee.com/explore](https://gitee.com/explore) 这个地址来了解 Gitee 上的优秀开源项目
-4.  [GVP](https://gitee.com/gvp) 全称是 Gitee 最有价值开源项目，是综合评定出的优秀开源项目
-5.  Gitee 官方提供的使用手册 [https://gitee.com/help](https://gitee.com/help)
-6.  Gitee 封面人物是一档用来展示 Gitee 会员风采的栏目 [https://gitee.com/gitee-stars/](https://gitee.com/gitee-stars/)
+## 特技
+- 支持Markdown格式的文章编写。
+- 提供丰富的文章分类和标签功能。
+- 支持多用户系统，每个用户都有独立的个人主页。
+- 响应式设计，适配各种设备访问。
